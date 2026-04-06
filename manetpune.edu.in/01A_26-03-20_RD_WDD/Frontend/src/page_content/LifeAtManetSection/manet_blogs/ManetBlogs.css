@@ -1,0 +1,81 @@
+/* Title */
+/* Year Dropdown - Right Top */
+.selectedYear {
+  float: right;
+  padding: clamp(8px, 1vw, 14px);
+}
+
+.year-title {
+  font-size: clamp(9px, 1.5vw, 16px);
+}
+.selectyear {
+  font-size: clamp(14px, 1.5vw, 18px);
+  background-color: #0b214a;
+  color: white;
+}
+
+/* Blog List container - horizontal layout */
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(15px, 2vw, 25px);
+}
+
+/* Blog Card */
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: clamp(8px, 1vw, 12px);
+  padding: clamp(10px, 1.5vw, 20px);
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.blog-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Content section: image + message */
+.blog-card-content {
+  display: flex;
+  gap: clamp(10px, 1vw, 20px);
+}
+
+/* Blog Image */
+.blog-image {
+  width: clamp(180px, 20vw, 250px);
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.blog-btn {
+  font-size: clamp(9px, 1vw, 14px);
+  background: none;
+  color: darkgoldenrod;
+}
+
+.blog-btn:hover {
+  color: #0b214a;
+  background: none;
+}
+
+@media (max-width: 480px) {
+  .blog-card {
+    width: 90%;
+  }
+
+  .blog-card-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .blog-image {
+    width: 60%;
+    height: auto;
+  }
+}

@@ -1,0 +1,43 @@
+.contact-us {
+  max-width: clamp(320px, 90vw, 1000px);
+  margin: 0 auto;
+  padding: clamp(20px, 3vw, 30px);
+}
+
+/* Cards grid */
+.contact-cards {
+  margin-top: clamp(30px, 5vw, 50px);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(15px, 3vw, 20px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.35);
+  padding: clamp(10px, 2vw, 20px);
+}
+
+/* Individual card */
+.contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(10px, 3vw, 15px);
+  padding: clamp(5px, 1.5vw, 20px) clamp(10px, 2vw, 20px);
+}
+
+/* Icon */
+.contact-card .icon img {
+  width: clamp(24px, 6vw, 30px);
+  height: clamp(24px, 6vw, 30px);
+}
+
+/* Content */
+.contact-card .content span {
+  color: #003153;
+  padding-right: clamp(5px, 2vw, 10px);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

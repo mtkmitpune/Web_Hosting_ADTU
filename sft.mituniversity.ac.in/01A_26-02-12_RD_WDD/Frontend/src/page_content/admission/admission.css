@@ -1,0 +1,171 @@
+.admission {
+  width: clamp(90%, 80vw, 80%);
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 20px) clamp(16px, 6vw, 100px);
+}
+
+.admission-section {
+  margin-bottom: clamp(24px, 6vw, 40px);
+}
+
+/* Table */
+.admission-table {
+  margin: 0 auto;
+  width: min(100%, 1000px);
+  border-collapse: collapse;
+}
+
+/* Cells */
+.admission-table th,
+.admission-table td {
+  font-size: clamp(11.5px, 1.2vw, 18px);
+  font-weight: 500;
+  border: 1px solid #ccc;
+  padding: clamp(10px, 2.5vw, 15px) clamp(12px, 3vw, 20px);
+  text-align: center;
+}
+
+.admission-table th {
+  background-color: #520c17;
+  color: goldenrod;
+  font-weight: 500;
+}
+
+/* stages */
+.stages-wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(30px, 1vw, 40px) 0;
+  max-width: clamp(350px, 90vw, 1400px);
+  margin: auto;
+}
+
+.stage-cards {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.stage-cards.right {
+  justify-content: flex-end;
+}
+
+.stage-cards::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(100deg, #8e2de2, #eb0a3e);
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+.stage-card {
+  width: 45%;
+  position: relative;
+  z-index: 1;
+  height: auto;
+  text-align: left;
+  border: none;
+  box-shadow: 0 4px 15px rgb(129, 128, 128);
+}
+
+.stage-cards.left .stage-card {
+  margin-left: 0;
+}
+
+.stage-cards.right .stage-card {
+  margin-right: 0;
+}
+
+/* Add connector dot for timeline style */
+.stage-cards::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: goldenrod;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.stage-text{
+  margin: 0;
+}
+/* faq */
+.faq-wrapper {
+    max-width: clamp(350px, 80vw, 1000px);
+  margin: clamp(30px, 5vw, 60px) auto; 
+}
+
+.faq-container{
+  padding:clamp(10px, 2vw, 30px)  0;
+}
+.faq-item {
+  border-bottom: 0.5px solid silver;
+}
+
+.faq-que {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+
+}
+
+.faq-que p{
+  color: #003153;
+  font-weight: 600;
+}
+.faq-icon {
+  font-size: clamp(20px, 4vw, 30px);  
+  color: #520c17;
+}
+
+@media (max-width: 768px) {
+  .admission-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .stages-wrapper {
+    gap: 25px;
+  }
+  .stage-cards,
+  .stage-cards.right {
+    justify-content: flex-start;
+  }
+
+  .stage-cards::before {
+    left: clamp(20px, 5vw, 30px);
+    width: clamp(2px, 0.5vw, 4px);
+  }
+
+  .stage-cards::after {
+    left: clamp(20px, 5vw, 30px);
+  }
+
+  .stage-card {
+    width: 100%;
+    margin-left: clamp(40px, 8vw, 60px); 
+    margin-right: 0;
+  }
+
+  .stage-cards .stage-card:first-child {
+    margin-left: clamp(40px, 8vw, 60px);
+  }
+
+  .stages-wrapper {
+    padding-left: clamp(20px, 5vw, 30px);
+    padding-right: clamp(20px, 5vw, 30px);
+  }
+}

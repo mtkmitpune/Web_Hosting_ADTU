@@ -1,0 +1,52 @@
+/* Notices & Circulars Page Specific Styles */
+
+.notices-circulars-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.notices-circulars-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.notice-circular-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.notice-circular-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.notice-circular-form input[type="text"],
+.notice-circular-form input[type="date"],
+.notice-circular-form input[type="file"],
+.notice-circular-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.file-preview {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+@media (max-width: 1024px) {
+  .notices-circulars-grid {
+    grid-template-columns: 1fr;
+  }
+}

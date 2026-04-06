@@ -1,0 +1,88 @@
+.awards-section{
+  margin-bottom: clamp(10px, 2vw, 50px);
+}
+.awardstory-top {
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  margin: 0 auto;
+  justify-content: space-between;
+  gap: clamp(10px, 2vw, 20px);
+  padding: clamp(10px, 2vw, 20px) ;
+}
+
+.awardstory-top-image img {
+  max-height: clamp(200px, 50vw,400px);
+  object-fit: cover;
+}
+
+
+
+/* .awards-section {
+  width: 100%;
+  padding-top: 30px;
+  text-align: center;
+  box-sizing: border-box;
+  background: black;
+}
+
+.awards-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+
+.awards-row {
+  display: grid;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.awards-row.five {
+  grid-template-columns: repeat(5, 1fr);
+  max-width: 85%;
+  gap: 40px;
+  margin: 0 auto;
+  padding: 50px 30px;
+}
+
+
+.award-card {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.award-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 25px;
+}
+
+.film-name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.award-name {
+  margin: 0;
+  font-size: 15px;
+  color: #696984;
+}
+
+.student-name {
+  margin: 0;
+  font-size: 16px;
+} */

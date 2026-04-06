@@ -1,0 +1,56 @@
+.whymanet-section {
+  padding: clamp(15px, 2vw, 30px) clamp(10px, 1.5vw, 20px);
+  background: white;
+  text-align: center;
+  box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Cards Grid */
+.whymanet-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(15px, 2vw, 30px);
+  width: 55%;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+/* Card */
+.whymanet-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: #fff;
+  color: black;
+  padding: clamp(4px, 0.6vw, 8px) clamp(20px, 3vw, 20px);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whymanet-card:hover {
+  transform: translateY(-6px);
+  background: #e0d4b8;
+}
+
+.whymanet-logos {
+  width: clamp(30px, 5vw, 70px);
+  height: clamp(30px, 5vw, 70px);
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .whymanet-cards-grid {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    gap: 0;
+  }
+
+  .whymanet-card {
+    box-shadow: none;
+    border-radius: 0;
+   padding: clamp(1px, 2vw, 15px);
+  }
+}

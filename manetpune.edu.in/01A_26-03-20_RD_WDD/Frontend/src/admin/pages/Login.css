@@ -1,0 +1,117 @@
+.admin-login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b214a, #b21f1f);
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.admin-login-card {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.admin-login-left {
+  flex: 1;
+  background: #111827;
+  color: #fff;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.admin-login-left h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.admin-login-left p {
+  opacity: 0.9;
+}
+
+.admin-login-right {
+  flex: 1;
+  padding: 32px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.admin-login-right h2 {
+  margin-bottom: 24px;
+}
+
+.admin-login-error {
+  background: #ffe5e5;
+  color: #b00020;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+button[type="submit"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 12px;
+  background: #cfb888;
+  color: #0b214a;
+  border: none;
+  border-radius: 6px;
+  font-size: clamp(9px, 1vw, 16px);
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s ease;
+}
+
+button[type="submit"]:hover:not(:disabled) {
+  background: #0b214a;
+  color: #fff;
+}
+
+button[type="submit"]:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .admin-login-card {
+    flex-direction: column;
+  }
+  .admin-login-left {
+    min-height: 180px;
+    padding: 20px;
+  }
+  .admin-login-right {
+    padding: 20px;
+  }
+}

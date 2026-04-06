@@ -1,0 +1,86 @@
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 20px);
+}
+
+/* Card */
+.feature-card {
+  flex: 1 1 clamp(150px, 12vw, 200px);
+  max-width: 250px;
+  padding: clamp(16px, 3vw, 30px) clamp(10px, 2vw, 20px);
+  text-align: center;
+}
+
+
+.feature-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Icon */
+.feature-icon {
+  background-color: whitesmoke;
+  width: clamp(48px, 12vw, 70px);
+  height: clamp(48px, 12vw, 70px);
+  border-radius: 50%;
+  padding: clamp(6px, 1.5vw, 10px);
+  object-fit: cover;
+  margin-bottom: clamp(10px, 2vw, 16px);
+}
+
+
+/* unique features */
+.unique-features {
+  padding: clamp(30px, 6vw, 60px) clamp(12px, 4vw, 20px);
+}
+
+.uq-features-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: clamp(450px, 90vw, 1200px);
+  margin: 0 auto;
+}
+
+/* Card */
+.uq-feature-card {
+  width: 60%;
+  opacity: 0;
+  transform: translateY(clamp(20px, 5vw, 40px));
+  animation: slideIn clamp(0.8s, 1.5s, 1.5s) forwards;
+    background-color: whitesmoke;
+}
+
+
+.uq-feature-card.left {
+  align-self: flex-start;
+}
+
+.uq-feature-card.right {
+  align-self: flex-end;
+}
+
+/* Animation keyframes */
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+/* @media (max-width: 768px) {
+  .feature-card {
+    width: 100%;
+    align-self: center !important;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .feature-card {
+    flex: 0 0 calc(50% - clamp(8px, 2vw, 16px));
+    max-width: calc(45% - clamp(8px, 2vw, 16px));
+  }
+} */

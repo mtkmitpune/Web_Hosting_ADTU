@@ -1,0 +1,166 @@
+/* Section Layout*/
+.alumni-section {
+  width: 100%;
+  padding: clamp(10px, 1vw, 30px) 0 clamp(30px, 3vw, 60px) 0;
+  text-align: center;
+}
+
+/* Carousel Container*/
+.alumni-carousel {
+  position: relative;
+  width: 100%;
+  max-width: clamp(350px, 80vw, 1200px);
+  margin: 0 auto;
+  padding: 0 clamp(80px, 12vw, 120px);
+}
+
+.alumni-carousel .slick-slide {
+  padding: clamp(8px, 1.5vw, 15px); 
+  box-sizing: border-box;
+}
+
+.alumni-carousel .slick-list {
+  margin: 0 calc(clamp(8px, 1.5vw, 15px) * -1);
+}
+
+
+/* Custom Arrows (Slick)*/
+.custom-arrow {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: linear-gradient(135deg, #cfb888, #b8a373);
+  padding: clamp(2px, 1vw, 4px) clamp(3px, 1vw, 6px);
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  backdrop-filter: blur(10px);
+}
+
+.custom-arrow:hover {
+  background: linear-gradient(135deg, #0b214a, #1a3a6b);
+  color: white;
+  transform: translateY(-50%) scale(1.15);
+}
+
+.next-arrow {
+  right: -80px;
+}
+
+.prev-arrow {
+  left:-80px;
+}
+
+/* Alumni Cards*/
+.alumni-card {
+  padding: clamp(10px, 2vw, 20px);
+  border-radius: clamp(15px, 3vw, 25px);
+  background: linear-gradient(145deg, #ffffff, #f8f9fa);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.05);
+  margin: clamp(5px, 1vw, 10px);
+  transition: all 0.4s ;
+  border: 1px solid rgba(207, 184, 136, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.alumni-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* Layout Inside Card */
+.alumni-top {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 20px);
+}
+
+/* Alumni Photo */
+.alumni-photo img {
+  width: clamp(120px, 15vw, 180px);
+  height: clamp(120px, 15vw, 180px);
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ddd;
+}
+
+.alumni-info{
+  text-align: start;
+}
+
+.designation {
+  margin: 0;
+  color: #666;
+  font-size: clamp(12px, 1.5vw, 18px);
+}
+
+/* Alumni Message Box*/
+.message {
+  text-align: left;
+  position: relative;
+  padding: clamp(5px, 0.5vw, 10px);
+  color: #444;
+}
+
+.quote-icon {
+  color: #e0b400;
+  font-size: clamp(14px, 3vw, 18px);
+}
+
+.quote-icon.left {
+  position: absolute;
+  top: -4px;
+  left: -4px;
+}
+
+.quote-icon.right {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+}
+
+/*  Slick Dots*/
+.slick-dots {
+  bottom: -30px !important;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+  opacity: 0.3;
+}
+
+.slick-dots li.slick-active button:before {
+  opacity: 0.9;
+  color: #333;
+}
+
+/*  MOBILE VIEW  */
+@media (max-width: 768px) {
+
+  .alumni-carousel {
+    padding: 0 40px; 
+    max-width: 80%;
+  }
+  .alumni-carousel .slick-slide {
+    padding: 10px;
+  }
+
+  .alumni-carousel .slick-list {
+    margin: 0 -10px;
+  }
+
+  .custom-arrow {
+    top: 35%;
+    padding: 0.5px 1.5px;
+  }
+
+  .next-arrow {
+    right: -30px;   
+  }
+
+  .prev-arrow {
+    left: -30px;
+  }
+}
+

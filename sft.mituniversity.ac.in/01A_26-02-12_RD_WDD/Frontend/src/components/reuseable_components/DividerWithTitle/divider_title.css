@@ -1,0 +1,22 @@
+.divider-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 20px);
+  width: 100%;
+}
+
+.divider-title-row .divider-wrapper {
+  flex-shrink: 0;
+}
+
+.title {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 1px;
+  color: #B22222;
+  font-size: clamp(20px, 3vw, 40px);
+  font-weight: 400;
+  text-align: center;
+  padding: 0 clamp(5px, 2vw, 30px);
+  margin-bottom: 0;
+}

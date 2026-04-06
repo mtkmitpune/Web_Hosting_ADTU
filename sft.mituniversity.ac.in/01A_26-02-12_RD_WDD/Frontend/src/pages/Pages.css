@@ -1,0 +1,226 @@
+html {
+  scroll-behavior: smooth;
+  background-color: white;
+  color: black;
+  margin: 0 auto;
+}
+
+.page-layout {
+  display: flex;
+  justify-content: center;
+  overflow: visible;
+  align-items: stretch;
+}
+
+/* Sidebar */
+.page-layout .sidebar {
+  position: sticky;
+  box-shadow: 10px 0 9px -9px rgba(0, 0, 0, 0.35);
+  top: clamp(5px, 1.5vw, 20px);
+  padding: clamp(10px, 2.5vw, 30px) 5px clamp(15px, 3vw, 80px)
+    clamp(5px, 2vw, 30px);
+  width: clamp(140px, 18vw, 300px);
+  height: auto;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+
+/* Main content */
+.page-content {
+  scroll-margin-top: 80px;
+  flex: 1;
+  width: 90%;
+  padding: clamp(10px, 1.5vw, 30px) clamp(15px, 4vw, 60px);
+  min-height: clamp(500px, 70vh, 1200px);
+  transition: all 0.3s ease;
+  text-align: start;
+}
+
+/* Subtitle & titles */
+.subtitle,
+.innerpage-title {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 1px;
+  font-size: clamp(15px, 2vw, 30px);
+  text-align: center;
+  font-weight: 400;
+  color: #003153;
+  margin: clamp(10px, 2vw, 20px) 0;
+}
+
+.innerpage-title {
+  color: #b22222;
+  text-align: left;
+}
+
+.innerpage-subtitle {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 1px;
+  color: #b22222;
+  font-size: clamp(14px, 2.5vw, 24px);
+  font-weight: 400;
+  margin: 0;
+}
+
+.innerpage-hg {
+  color: #0E0E55;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+p {
+  font-family: "Poppins-Medium", Helvetica;
+  font-size: clamp(11px, 1.2vw, 16px);
+  font-weight: 400;
+  letter-spacing: clamp(0.3px, 1vw, 0.5px);
+  line-height: clamp(18px, 3vw, 26px);
+  color: black;
+}
+
+/* Text utilities */
+.ld-name {
+  font-size: clamp(14px, 2.5vw, 20px);
+  font-weight: 600;
+  margin: 10px;
+  color: #0E0E55;
+}
+
+.common-title {
+  line-height: 25px;
+  text-align: center;
+  margin: clamp(1px, 0.2vw, 10px);
+  font-size: clamp(14px, 2.5vw, 20px);
+  font-weight: 500;
+  color: #F28C28;
+}
+
+.span-text {
+  color: #F28C28;
+  margin: 10px;
+  font-weight: 600;
+}
+
+/* List */
+.page-list {
+  font-family: "Poppins-Medium", Helvetica;
+  color: black;
+  padding-left: clamp(15px, 3vw, 25px);
+  font-size: clamp(11px, 1.2vw, 16px);
+  font-weight: 400;
+  line-height: clamp(15px, 1.2vw, 25px);
+  text-align: start;
+}
+
+.page-list li {
+  color: black;
+  margin-top: clamp(5px, 1vw, 10px);
+  font-size: clamp(11px, 1.2vw, 16px);
+  font-weight: 400;
+  line-height: clamp(15px, 1.2vw, 25px);
+}
+
+/* Button */
+.button {
+  padding: clamp(5px, 0.8vw, 10px) clamp(10px, 1.5vw, 20px);
+  border: none;
+  color: #fff;
+  font-size: clamp(8px, 1.2vw, 15px);
+  cursor: pointer;
+  border-radius: clamp(8px, 1.5vw, 10px);
+  background: linear-gradient(100deg, #8e2de2, #eb0a3e);
+  transition: transform 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+.btn-heading {
+  font-size: clamp(14px, 3vw, 25px);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* Card */
+.common-card {
+  text-align: center;
+  padding: clamp(12px, 1.5vw, 25px);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s ease;
+  border-right: 4.5px solid rgba(102, 21, 33, 0.25);
+  border-bottom: 4.5px solid rgba(102, 21, 33, 0.25);
+  position: relative;
+}
+
+.common-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 4px 8px rgba(82, 12, 23, 0.25);
+}
+
+/* .common-card {
+  text-align: center;
+  padding: clamp(5px, 1vw, 20px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.common-card:hover {
+  transform: translateY(-8px);
+}
+
+.common-card-desc {
+  color: black;
+} */
+
+/*TABLET RESPONSIVENESS*/
+@media (max-width: 992px) {
+  .page-layout {
+    gap: 10px;
+  }
+
+  .page-layout .sidebar {
+    width: clamp(160px, 25vw, 220px);
+  }
+
+  .page-content {
+    padding: 20px;
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+  .page-layout {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .page-layout .sidebar {
+    position: relative;
+    width: 95%;
+    box-shadow: 0 6px 12px -6px rgba(255, 255, 255, 0.35);
+    margin-bottom: 0;
+  }
+
+  .page-content {
+    width: fit-content;
+    padding: 0 15px 15px 15px;
+  }
+
+  .innerpage-title {
+    text-align: center;
+  }
+
+  .button {
+    align-self: center;
+  }
+}

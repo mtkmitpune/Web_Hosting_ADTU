@@ -1,0 +1,34 @@
+/* .faculty-container {
+    padding: clamp(20px, 2vw, 40px) clamp(15px, 1.5vw, 20px);
+  max-width: 1200px;
+  margin: 0 auto;
+} */
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(25px, 3vw, 40px);
+}
+
+.faculty-card {
+  background: none;
+  box-shadow: none;
+}
+.faculty-img-wrapper {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 15px;
+}
+
+.faculty-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.common-card:hover .faculty-img-wrapper img {
+  transform: scale(1.05);
+}

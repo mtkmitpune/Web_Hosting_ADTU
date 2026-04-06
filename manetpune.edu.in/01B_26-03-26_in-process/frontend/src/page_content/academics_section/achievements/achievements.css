@@ -1,0 +1,95 @@
+.achievement-section {
+  margin-top: 20px;
+}
+
+.faculty-ach-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.faculty-ach-card {
+  max-width: 1000px;
+  display: flex;
+  margin: 0 auto;
+  flex-direction: column; 
+  gap: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: clamp(15px, 2vw, 25px);
+  background: #fff;
+}
+
+.faculty-ach-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.faculty-ach-photo {
+  width: clamp(120px, 10vw, 180px);
+  height: clamp(120px, 10vw, 180px);
+  object-fit: cover;
+   object-position: top;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.faculty-ach-info {
+  width: 100%;
+}
+/* student ach */
+.student-ach-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(15px, 1.5vw, 25px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  padding: clamp(5px, 1vw, 15px) clamp(20px, 2vw, 40px);
+  width: 90%;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+.student-ach-card {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 2vw, 30px);
+  width: calc(50% - clamp(15px, 1.5vw, 25px)); /* 2 cards per row */
+  padding: clamp(15px, 2vw, 30px) 0;
+}
+
+@media (max-width: 768px) {
+  .student-ach-card {
+    width: 100%; /* 1 per row on mobile */
+  }
+}
+
+.std-ach-img {
+  margin: 0 auto;
+  width: clamp(220px, 20vw, 350px);
+  height: auto;
+  border-radius: clamp(8px, 1vw, 12px);
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ach-name {
+  color: #0b214a;
+  font-size: clamp(14px, 1.5vw, 22px);
+  font-weight: 600;
+  margin-bottom: clamp(5px, 0.5vw, 10px);
+  position: relative;
+  display: inline-block; /* important */
+}
+
+.ach-name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background-color: darkgoldenrod;
+}

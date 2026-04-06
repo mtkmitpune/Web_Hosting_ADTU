@@ -1,0 +1,23 @@
+
+/* Container */
+.about-mit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(15px, 1.5vw, 20px);
+}
+
+/* Image Wrapper */
+.about-mit-image img {
+  width: clamp(150px, 20vw, 260px);
+  height: auto;
+  margin: clamp(5px, 1vw, 20px);
+}
+
+/* MOBILE ONLY — stack vertically */
+@media (max-width: 768px) {
+  .about-mit-top {
+    flex-direction: column-reverse;        
+  }
+}
+

@@ -1,0 +1,51 @@
+.happenings-inner-wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: clamp(20px, 3vw, 40px) 0;
+}
+
+/* Card */
+.happening-inner-card {
+  margin-bottom: clamp(30px, 4vw, 60px);
+}
+
+/* Gallery */
+.happening-inner-gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 400px));
+  gap: clamp(10px, 1.5vw, 20px);
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.happening-inner-gallery img {
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.happening-inner-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .happening-inner-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .happening-inner-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .happening-inner-title {
+    font-size: 20px;
+  }
+}

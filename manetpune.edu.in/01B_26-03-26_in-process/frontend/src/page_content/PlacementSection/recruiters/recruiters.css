@@ -1,0 +1,19 @@
+.recruiters-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 30px;
+  align-items: center;
+  justify-items: center;
+  margin-top: 30px;
+}
+
+.recruiter-logo {
+  max-width: 140px;
+  max-height: 80px;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.recruiter-logo:hover {
+  transform: scale(1.05);
+}

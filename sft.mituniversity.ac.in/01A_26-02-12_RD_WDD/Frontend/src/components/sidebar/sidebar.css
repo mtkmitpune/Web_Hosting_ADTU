@@ -1,0 +1,149 @@
+.sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: clamp(8px, 1vw, 14px);
+  font-size: clamp(11.5px, 1.2vw, 18px);
+  font-weight: 500;
+  text-align: start;
+}
+
+.sidebar li a.active-link {
+  background-color: #520c17;
+  color: goldenrod;
+}
+
+.sidebar li a,
+.sidebar li .sidebar-link {
+  text-decoration: none;
+  color: #003153;
+  display: block;
+  padding: clamp(3px, 0.8vw, 10px) 0 clamp(6px, 0.8vw, 10px)
+    clamp(20px, 3vw, 40px);
+  line-height: clamp(20px, 3vw, 30px);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.sidebar li.active a,
+.sidebar li a:hover {
+  background-color: #520c17;
+  color: goldenrod;
+}
+
+.sidebar li.active .sidebar-link,
+.sidebar li .sidebar-link:hover {
+  background-color: #520c17;
+  color: goldenrod;
+}
+
+/* Mobile menu icon */
+.mobile-menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #520c17;
+  padding: 10px 0 0 10px;
+}
+
+/* Close icon inside sidebar */
+.mobile-close-icon {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+  text-align: right;
+  color: white;
+  padding-right: 10px;
+}
+
+/* Mobile behavior */
+@media (max-width: 768px) {
+  .page-layout {
+    display: block;
+  }
+
+  .page-layout .sidebar {
+    display: none;
+    margin-bottom: 15px !important;
+    padding: 0 20px !important;
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  .sidebar.open {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 260px;
+    height: 100vh;
+  
+    background: #520c17;
+    z-index: 999;
+    transition: left 0.3s ease;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .mobile-close-icon {
+    display: block;
+  }
+
+  .sidebar ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(8px, 2vw, 14px);
+  }
+
+  .sidebar li a,
+  .sidebar li .sidebar-link {
+    padding-left: 0;
+    line-height: 1;
+     color: white;
+  }
+}
+
+/* @media (max-width: 768px) {
+
+  .sidebar ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .sidebar li {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    margin: 0;
+  }
+
+ 
+  .sidebar li::before {
+    content: "|";
+    color: rgba(255, 255, 255, 0.4);
+    margin: 0 clamp(6px, 1.5vw, 12px);
+  }
+
+
+  .sidebar li:first-child::before {
+    content: "";
+    margin: 0;
+  }
+
+  .sidebar li a,
+  .sidebar li .sidebar-link {
+    padding: clamp(6px, 2vw, 10px) 0;
+    line-height: 1.2;
+    text-align: left;
+  }
+} */

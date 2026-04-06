@@ -1,0 +1,73 @@
+.divider-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(20px, 3vw, 40px);
+}
+
+/* Base divider line */
+.divider-effect {
+  position: relative;
+  width: clamp(50px, 5vw, 100px);
+  height: clamp(1px, 0.3vw, 3px);
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+}
+
+/* Diamond spark */
+.divider-effect::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: clamp(5px, 1vw, 10px);
+  height: clamp(5px, 1vw, 10px);
+  background: whitesmoke;
+  transform: translateY(-50%) rotate(45deg);
+  box-shadow: 0 0 clamp(4px, 1vw, 10px) rgba(255, 255, 255, 0.8);
+}
+
+/* Small sparkle */
+.divider-effect::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(8px, 2vw, 12px);
+  color: white;
+  opacity: 0.9;
+  text-shadow: 0 0 clamp(3px, 1vw, 8px) rgba(255, 255, 255, 0.8);
+}
+
+/* LEFT POINTING (line → spark → small spark) */
+.divider-wrapper.left .divider-effect::before {
+  right: -8px;
+}
+
+.divider-wrapper.left .divider-effect::after {
+  right: -20px;
+}
+
+/* RIGHT POINTING (small spark → spark → line) */
+.divider-wrapper.right {
+  flex-direction: row-reverse;
+}
+
+.divider-wrapper.right .divider-effect {
+  background: linear-gradient(
+    to left,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+}
+
+.divider-wrapper.right .divider-effect::before {
+  left: -8px;
+}
+
+.divider-wrapper.right .divider-effect::after {
+  left: -20px;
+}

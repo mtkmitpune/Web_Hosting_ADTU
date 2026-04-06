@@ -1,0 +1,15 @@
+.process-top-section {
+  width: 80%;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: clamp(10px, 1.5vw, 20px);
+  margin: 0 auto;
+}
+
+.process-top-right {
+  text-align: center;
+}
+
+.process-icons {
+  width: clamp(40px, 5vw, 60px) !important;
+}

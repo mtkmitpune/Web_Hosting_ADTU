@@ -1,0 +1,106 @@
+/* Faculty Information Page Specific Styles */
+
+.faculty-information-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.faculty-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faculty-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+.faculty-form input[type="text"],
+.faculty-form input[type="file"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+
+.image-preview img {
+  width: 118px;
+  height: 118px;
+  object-fit: cover;
+}
+
+.faculty-list-card {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.faculty-list-card .admin-table {
+  table-layout: fixed;
+}
+
+.faculty-list-card .admin-table th:nth-child(1),
+.faculty-list-card .admin-table td:nth-child(1) {
+  width: 80px;
+  min-width: 80px;
+}
+
+.faculty-list-card .admin-table th:nth-child(2),
+.faculty-list-card .admin-table td:nth-child(2) {
+  width: 25%;
+  min-width: 150px;
+}
+
+.faculty-list-card .admin-table th:nth-child(3),
+.faculty-list-card .admin-table td:nth-child(3) {
+  width: 25%;
+  min-width: 150px;
+}
+
+.faculty-list-card .admin-table th:nth-child(4),
+.faculty-list-card .admin-table td:nth-child(4) {
+  width: 100px;
+  min-width: 100px;
+}
+
+.faculty-list-card .admin-table th:nth-child(5),
+.faculty-list-card .admin-table td:nth-child(5) {
+  width: 200px;
+  min-width: 200px;
+}
+
+.faculty-thumb {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.faculty-thumb-placeholder {
+  width: 50px;
+  height: 50px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: #9ca3af;
+  border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 1024px) {
+  .faculty-grid {
+    grid-template-columns: 1fr;
+  }
+}

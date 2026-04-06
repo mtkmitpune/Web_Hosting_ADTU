@@ -1,0 +1,171 @@
+.national-awards {
+  margin-top: clamp(15px, 2vw, 30px);
+  padding: clamp(15px, 2vw, 30px) 0;
+  background-color: #520c17;
+  /* background-image: url("/public/assets/images/background/nt_frame.svg"); */
+}
+
+.nt-title{
+  color: goldenrod;
+  text-align: center;
+    font-size: clamp(20px, 3vw, 40px);
+    margin: 0;
+}
+/* Card */
+.awards-card {
+  background-image: url("/public/assets/images/background/nt_frame.svg");
+  background-size: 100%;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Layout */
+.awards-content {
+  /* gap: clamp(15px, 1.5vw, 30px); */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: clamp(10px, 5vw, 50px) clamp(50px, 10vw, 100px);
+}
+
+.awards-left {
+  padding-left: clamp(15px, 1.5vw, 30px);
+  /* height: clamp(120px, 20vw, 300px); */
+}
+
+/* List */
+.awards-list {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+  text-align: start;
+}
+
+.awards-list li,
+.awards-list li a {
+  color: #ffffff !important;
+}
+
+.awards-list li::before {
+  content: "✦";
+  margin-right: 10px;
+  color: white;
+}
+
+.watch-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: clamp(15px, 1.5vw, 30px);
+}
+
+/* Button */
+.watch-button {
+  margin: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(10px, 1.5vw, 20px);
+  background: none;
+  border: none;
+  color: goldenrod;
+  font-size: clamp(10px, 1.5vw, 16px);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.watch-button .icon {
+  font-size: clamp(15px, 1.5vw, 30px);
+  color: white;
+  background-color: red;
+  border: 1px solid red;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+/* Image slider */
+.image-slider {
+  padding: clamp(5px, 1vw, 40px) 0;
+  position: relative;
+  height: clamp(200px, 20vw, 300px);
+  overflow: hidden;
+}
+
+.image-slider img {
+  height: clamp(200px, 20vw, 320px);
+  width: 90%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  opacity: 0;
+  transform: translateX(100%);
+  transition: all 1s ease;
+}
+
+.image-slider img.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Animation */
+@keyframes borderRotate {
+  100% {
+    --angle: 420deg;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .national-awards {
+    background-size: 95%;
+    background-position: center 85%;
+    background-repeat: no-repeat;
+  }
+
+  .awards-content {
+    order: 2;
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 10px;
+  }
+
+  /* Reverse order on smaller screens */
+  .awards-content > *:first-child {
+    order: 2;
+  }
+
+  .awards-content > *:last-child {
+    order: 1;
+  }
+
+  .image-slider img {
+    width: 100%;
+  }
+}
+
+/* CSS custom properties */
+/* @property --angle {
+  syntax: "<angle>";
+  initial-value: 90deg;
+  inherits: true;
+}
+
+:root {
+  --d: 2500ms;
+  --angle: 90deg;
+  --c1: rgba(168, 239, 255, 1);
+  --c2: rgba(168, 239, 255, 0.1);
+} */
+
+/* .gradient-border {
+  border: 4px solid;
+  border-image: conic-gradient(
+      from var(--angle),
+      var(--c2),
+      var(--c1) 0.1turn,
+      var(--c1) 0.15turn,
+      var(--c2) 0.25turn
+    )
+    30;
+  animation: borderRotate var(--d) linear infinite;
+} */
