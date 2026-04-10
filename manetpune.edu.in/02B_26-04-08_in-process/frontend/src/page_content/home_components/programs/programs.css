@@ -1,0 +1,119 @@
+/* Programs Wrapper */
+.programs {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+  padding: clamp(10px, 3vw, 30px) 0;
+}
+
+/* Programs Container */
+.programs-container {
+  width: min(90%, 93.75em);
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Responsive Grid */
+.programs-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(clamp(160px, 20vw, 350px), 1fr)
+  );
+  justify-content: center;
+}
+
+/*  Card */
+.program-card {
+  border-radius: clamp(0px, 1vw, 15px);
+  padding: 0;
+  margin: clamp(8px, 1.2vw, 22px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  background: #fff;
+  overflow: hidden;
+}
+
+.program-card:hover {
+  background-color: #e0d4b8;
+}
+
+.program-card:hover .program-top,
+.program-card:hover .program-top h3 {
+  background-color: white;
+  color: #0b214a;
+}
+
+.program-card:hover #program-btn {
+  background-color: whitesmoke;
+  color: #072040;
+}
+
+/* Program Top (header area) */
+.program-top {
+  background: #0b214a;
+  color: #fff;
+  text-align: start;
+  padding: clamp(5px, 1vw, 15px);
+  display: flex;
+  gap: clamp(5px, 2vw, 20px);
+}
+
+/* Icon */
+.program-top img {
+  width: clamp(35px, 4.2vw, 70px);
+  height: clamp(35px, 4.2vw, 70px);
+  border-radius: 50%;
+  object-fit: contain;
+  background: white;
+}
+
+/* Program Title */
+.pg-title {
+  font-weight: 600;
+  font-size: clamp(12px, 1.5vw, 22px);
+  margin: 0;
+  line-height: clamp(15px, 2vw, 32px);
+}
+
+/* Line Divider */
+.program-line {
+  width: clamp(70%, 70%, 70%);
+  height: 2px;
+  background-color: skyblue;
+  text-align: left;
+}
+
+.program-info {
+  text-align: left;
+  padding: 0 clamp(10px, 2vw, 15px);
+}
+
+/* Duration */
+.program-duration {
+  font-size: clamp(10px, 1.3vw, 16px);
+  font-weight: 500;
+  color: #696983;
+  text-align: left;
+}
+
+/* Button */
+#program-btn {
+  margin: 10px auto;
+  background-color: rgb(206, 202, 202);
+}
+
+a {
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  #program-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    border-radius: 0;
+  }
+}

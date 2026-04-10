@@ -1,0 +1,20 @@
+.syllabus-tables-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 0 auto;
+}
+
+#syllabus-table {
+  flex: 1 1 calc(50% - 40px) !important;
+  width: clamp(280px, 32vw, 550px);
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  #syllabus-table {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

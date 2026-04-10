@@ -1,0 +1,15 @@
+.logo-card {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, 1vw, 12px);
+  width: fit-content !important;
+}
+
+.logo-card img {
+  max-width: clamp(120px, 15vw, 160px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}

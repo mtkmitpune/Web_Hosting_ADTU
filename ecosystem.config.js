@@ -23,11 +23,7 @@ const ROOT = __dirname;
 
 const MANET_BACKEND = path.join(
   ROOT,
-  "manetpune.edu.in",
-  
-  // Change this to whenever new version folder is added ( ex. 02B_26-03-26_in-process )
-  "01B_26-03-26_in-process",
-  
+  "manetpune.edu.in",  
   "backend"
 );
 

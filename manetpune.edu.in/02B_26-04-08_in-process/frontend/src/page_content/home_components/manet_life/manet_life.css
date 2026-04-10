@@ -1,0 +1,105 @@
+.manetlife {
+  padding: clamp(15px, 3vw, 40px);
+  background: url("../../../../public/assets/images/about/About_MANET.webp")
+    no-repeat center calc(25% - 10px) / 120% auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.manetlife::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 0;
+}
+
+.manetlife-container {
+  position: relative;
+  z-index: 1;
+  max-width: clamp(100%, 70vw, 60%);
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+}
+
+/* Title / Subtitle */
+#manetlife-title,
+#manetlife-subtitle {
+  color: whitesmoke;
+  font-weight: 700;
+}
+
+.manetlife-cards {
+  display: flex;
+  justify-content: center;
+}
+.manetlife-cards-grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  width: max-content;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: clamp(5px, 1vw, 15px);
+  scrollbar-width: none;
+}
+
+@media (max-width: 768px) {
+  .manetlife-cards-grid {
+    gap: 0px;
+  }
+}
+
+.manetlife-card {
+  /* flex: 1 1 30%; */
+  background: #07204080;
+  backdrop-filter: blur(5px);
+  border: none;
+  padding: clamp(5px, 1.2vw, 25px) clamp(4px, 1vw, 25px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s ease;
+}
+
+.manetlife-btn-grid {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1vw, 15px);
+}
+
+.manetlife-btn-grid a {
+  text-decoration: none;
+  color: inherit;
+  font-family: inherit;
+}
+
+.manetlife-card-btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(5px, 0.8vw, 12px);
+  padding: clamp(6px, 1.3vw, 18px) clamp(4px, 1vw, 22px);
+  border: none;
+  border-radius: 8px;
+  background: #072040;
+  color: #fff;
+  font-weight: 500;
+  font-size: clamp(10px, 1.2vw, 16px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.manetlife-card-btn:hover {
+  background: #cbd1da;
+  color: #072040;
+  font-weight: 600;
+}
+
+.manetlife-icon {
+  color: #cfb888;
+  padding: 0 clamp(0px, 1vw, 15px);
+  font-size: clamp(14px, 1.5vw, 22px);
+}

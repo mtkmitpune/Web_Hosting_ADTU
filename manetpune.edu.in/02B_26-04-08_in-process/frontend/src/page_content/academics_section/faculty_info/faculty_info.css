@@ -1,0 +1,46 @@
+.faculty-section {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(clamp(150px, 20vw, 180px), 1fr)
+  );
+  gap: clamp(15px, 3vw, 30px);
+  /* width: min(100%, 1200px); */
+  margin: 0 auto;
+  padding: clamp(10px, 3vw, 20px);
+}
+
+.faculty-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 clamp(15px, 3vw, 20px);
+  border-radius: clamp(8px, 1.5vw, 12px);
+}
+
+.faculty-image-container {
+  width: clamp(100px, 20vw, 150px);
+  height: clamp(100px, 20vw, 150px);
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.faculty-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.faculty-info {
+  text-align: center;
+  width: 100%;
+}
+#faculty-name {
+  font-size: clamp(10px, 1.2vw, 16px);
+  margin-bottom: clamp(2px, 0.5vw, 5px);
+}
+#faculty-desi {
+  font-size: clamp(9px, 1vw, 15px);
+  margin: 0;
+}

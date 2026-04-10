@@ -1,0 +1,69 @@
+/* Cards Container (Vertical Full Width) */
+.happenings-grid {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vw, 30px);
+}
+
+/* Single Card */
+.happening-card {
+  width: 90%;
+  background: #fff;
+  border-radius: 12px;
+  padding: clamp(15px, 2vw, 25px);
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.happening-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.happening-icon {
+  color: darkgoldenrod;
+  font-size: clamp(15px, 2vw, 25px);
+}
+
+.happening-heading {
+  font-size: clamp(12px, 1.3vw, 22px);
+  color: darkgoldenrod;
+  font-weight: 500;
+}
+
+.happenings-date {
+  font-size: clamp(12px, 1.4vw, 22px);
+  color: #777;
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* Images Section */
+.happening-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 400px));
+  gap: clamp(10px, 5vw, 50px);
+  justify-content: center;
+}
+
+
+.happening-images img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .happening-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .happening-images {
+    display: flex;
+    max-width: 150px;
+    margin: 0 auto;
+  }
+}

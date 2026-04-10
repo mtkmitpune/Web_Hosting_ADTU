@@ -1,0 +1,42 @@
+const express = require('express');
+const multer = require('multer');
+const router = express.Router();
+const controller = require('../controllers/alumniSpeakController');
+const { requireAdminAuth, requireRole } = require('../middleware/adminAuth');
+
+const storage = multer.memoryStorage();
+const upload = multer({
+  storage,
+  limits: { fileSize: 1 * 1024 * 1024 }, // 1MB guard; controller enforces 200KB
+  fileFilter: (req, file, cb) => {
+    if (file.mimetype.startsWith('image/')) return cb(null, true);
+    return cb(new Error('Only image files are allowed'), false);
+  },
+});
+
+// Public
+router.get('/public', controller.getPublic);
+
+// Protected
+router.use(requireAdminAuth);
+router.get('/', controller.list);
+router.get('/:id', controller.getOne);
+router.post('/', upload.single('student_photo'), requireRole('superadmin', 'web_coordinator'), controller.create);
+router.put('/:id', upload.single('student_photo'), requireRole('superadmin', 'web_coordinator'), controller.update);
+router.delete('/:id', requireRole('superadmin', 'web_coordinator'), controller.delete);
+router.post('/:id/approve', requireRole('superadmin'), controller.approve);
+router.post('/:id/reject', requireRole('superadmin'), controller.reject);
+
+module.exports = router;
+
+
+
+
+
+
+
+
+
+
+
+
