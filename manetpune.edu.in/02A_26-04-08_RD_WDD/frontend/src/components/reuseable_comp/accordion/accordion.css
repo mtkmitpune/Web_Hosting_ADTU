@@ -1,0 +1,71 @@
+.accordion-section {
+  position: relative;
+  width: min(100%, 1200px);
+  border-radius: clamp(6px, 0.9vw, 12px);
+  margin: clamp(20px, 2vw, 30px) auto 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* CARD HEADER */
+.accordion-cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(5px, 1vw, 15px) clamp(10px, 1.5vw, 20px);
+  cursor: pointer;
+  background: linear-gradient(135deg, #c8dbf3, #a7d0e4);
+  color: white;
+  border-radius: clamp(6px, 0.9vw, 10px);
+}
+
+.accordion-cards:hover {
+  filter: brightness(1.05);
+}
+
+/* TITLE + ICON */
+.accordion-title {
+  font-size: clamp(11px, 1.3vw, 17px);
+  font-weight: 500;
+  color: #072040;
+  margin: 0;
+}
+
+.accordion-icon {
+  font-size: clamp(16px, 2vw, 30px);
+  color: #072040;
+}
+
+/* CONTENT */
+.accordion-content {
+  width: min(95%, 1200px);
+  margin: 0 auto;
+   text-align: justify;           /* Clean block alignment */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* INNER ACCORDION */
+.inner-accordion-section .accordion-section {
+  width: min(100%, 1000px);
+  margin-top: clamp(10px, 1.5vw, 25px);
+}
+
+.inner-accordion-cards {
+  background: #cfb888 !important;
+  padding: clamp(8px, 1.2vw, 15px);
+  border-radius: clamp(6px, 0.9vw, 10px);
+}
+
+.inner-accordion-section .accordion-title {
+  font-size: clamp(12px, 1.5vw, 16px);
+}
+
+.inner-accordion-cards .accordion-title {
+  color: #000 !important;
+}
+
+.inner-accordion-cards .accordion-icon {
+  color: whitesmoke;
+}

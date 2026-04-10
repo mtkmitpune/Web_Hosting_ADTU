@@ -1,0 +1,93 @@
+.statistics-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 4vw, 40px);
+  margin: clamp(14px, 3vw, 30px) 0;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.statistics-title{
+  font-size: clamp(14px, 3vw, 20px);
+  font-weight: 600;
+  color: goldenrod;
+}
+/* Year selector */
+.year-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.statistics-year {
+  font-size: clamp(13px, 1.6vw, 16px);
+  font-weight: 500;
+  color: #072040;
+}
+
+.year-dropdown {
+  padding: 6px 14px;
+  font-size: clamp(12px, 1.6vw, 15px);
+  background-color: #072040;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.year-dropdown:hover {
+  background-color: #006fd6;
+  transform: translateY(-1px);
+}
+
+/* Chart wrapper */
+.chart-wrapper {
+  margin: 0 auto;
+  padding: 10px 0 20px;
+  max-width: 900px; /* 👈 keeps bars taller */
+  height: 500px;
+  overflow: visible;
+}
+
+.chart-wrapper:focus,
+.chart-wrapper *:focus {
+  outline: none;
+}
+
+/* Labels on bars */
+.recharts-text {
+  font-size: clamp(10px, 1vw, 18px);
+  font-weight: 500;
+}
+
+/* Axis ticks */
+.recharts-cartesian-axis-tick-value {
+  font-size: clamp(11px, 1.2vw, 16px);
+  fill: #072040;
+  padding-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,218 @@
+/* Accessibility Toggle Button */
+.accessibility-toggle {
+  position: fixed;
+  top: calc(35vh + 20vw);
+  right: 0;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: clamp(5px, 1vw, 15px);
+  border-radius: 8px 0 0 8px;
+  cursor: pointer;
+  z-index: 9998;
+  box-shadow: -2px 2px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  filter: none !important;
+}
+
+.accessibility-toggle:hover {
+  background: #0056b3;
+  padding-right: clamp(16px, 2vw, 20px);
+}
+
+/* Accessibility Panel */
+.accessibility-panel {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  background: white;
+  border-radius: 12px 0 0 12px;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  width: clamp(280px, 25vw, 350px);
+  max-height: 90vh;
+  overflow-y: auto;
+  filter: none !important;
+}
+
+.accessibility-header {
+  position: relative;
+  padding: clamp(12px, 1.5vw, 16px);
+  border-bottom: 1px solid #e5e7eb;
+  background: #f8f9fa;
+  border-radius: 12px 0 0 0;
+}
+
+.accessibility-header h3 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(12px, 1.5vw, 18px);
+  color: #333;
+}
+
+.acc-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: clamp(24px, 2vw, 30px);
+  cursor: pointer;
+  color: black;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+}
+
+.accessibility-content {
+  padding: clamp(12px, 1.5vw, 16px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1vw, 12px);
+}
+
+.accessibility-option {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.accessibility-option.full-width {
+  width: 100%;
+}
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1vw, 12px);
+  padding: clamp(10px, 1.2vw, 12px);
+  background: #f8f9fa;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: clamp(13px, 1.2vw, 14px);
+  width: 100%;
+  text-align: left;
+}
+
+.option-btn:hover {
+  background: #e9ecef;
+  border-color: #007bff;
+}
+
+.option-btn.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.accessibility-option label {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1vw, 10px);
+  font-size: clamp(13px, 1.2vw, 14px);
+  font-weight: 500;
+  color: #333;
+}
+
+.accessibility-option select {
+  padding: clamp(8px, 1vw, 10px);
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: clamp(12px, 1.1vw, 14px);
+  background: white;
+  cursor: pointer;
+}
+
+.accessibility-option input[type="range"] {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #e5e7eb;
+  outline: none;
+  cursor: pointer;
+}
+
+.accessibility-option input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #007bff;
+  cursor: pointer;
+}
+
+.reset-btn {
+  margin: 0 auto;
+  padding: clamp(10px, 1.2vw, 12px);
+  background: #0b214a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: clamp(13px, 1.2vw, 14px);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: darkgoldenrod;
+}
+
+/* Big Cursor */
+html.big-cursor,
+html.big-cursor * {
+  cursor:
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="10" fill="black" opacity="0.5"/><circle cx="16" cy="16" r="8" fill="white"/></svg>')
+      16 16,
+    auto !important;
+}
+
+/* Reading Guide */
+.reading-guide-line {
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(255, 0, 0, 0.5);
+  pointer-events: none;
+  z-index: 9998;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+html.reading-guide {
+  position: relative;
+}
+
+/* Pause Animations */
+html.pause-animations * {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+
+/* High Contrast */
+html.high-contrast {
+  filter: contrast(1.5);
+}
+
+html.high-contrast * {
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Color Blind Modes */
+html.colorblind-protanopia {
+  filter: url("#protanopia-filter");
+  -webkit-filter: url("#protanopia-filter");
+}
+
+html.colorblind-deuteranopia {
+  filter: url("#deuteranopia-filter");
+  -webkit-filter: url("#deuteranopia-filter");
+}
+
+html.colorblind-tritanopia {
+  filter: url("#tritanopia-filter");
+  -webkit-filter: url("#tritanopia-filter");
+}

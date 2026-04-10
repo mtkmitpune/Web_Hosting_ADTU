@@ -1,0 +1,70 @@
+/* Placed Students Page Specific Styles */
+
+.placed-students-admin-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.placed-students-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.placed-student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.placed-student-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.placed-student-form input[type="text"],
+.placed-student-form input[type="number"],
+.placed-student-form input[type="file"],
+.placed-student-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.image-preview img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.student-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.student-thumb-placeholder {
+  width: 60px;
+  height: 60px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: #9ca3af;
+  border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 1024px) {
+  .placed-students-grid {
+    grid-template-columns: 1fr;
+  }
+}

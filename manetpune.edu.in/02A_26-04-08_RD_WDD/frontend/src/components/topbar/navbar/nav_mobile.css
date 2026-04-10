@@ -1,0 +1,170 @@
+/* HAMBURGER ICON (LEFT TOP)*/
+.ham-menu {
+  position: fixed;
+  top: 8px;
+  left: 10px;
+  cursor: pointer;
+  z-index: 3000;
+  padding: 0 3px;
+  display: none;
+  background: #1c5db1;
+}
+
+/* Show hamburger on mobile */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0px;
+    height: auto; /* remove fixed height if any */
+  }
+  .menu-web {
+    display: none;
+  }
+
+  .ham-menu {
+    display: block;
+  }
+}
+
+/*MOBILE MENU WRAPPER*/
+.menu-mobile {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 80%;
+  max-width: 350px;
+  height: 100vh;
+  background: white;
+  color: #072040;
+  overflow-y: auto;
+  transition: left 0.3s ease-in-out;
+  z-index: 2005;
+  padding-bottom: 50px;
+}
+
+.menu-mobile.active {
+  left: 0;
+}
+
+/* TOP LOGO SECTION INSIDE MENU*/
+.menu-logos {
+  background-color: #072040;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin: 0;
+}
+
+.menu-logos img {
+  max-width: 120px;
+  max-height: 50px;
+}
+
+/*NAV LINKS (MOBILE)*/
+.nav-links-mobile {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-link-mobile {
+  display: block;
+  padding: 15px 20px;
+  font-size: 14px;
+  color: #072040;
+  text-decoration: none;
+  text-align: left;
+}
+
+.nav-link-mobile:hover {
+  background: rgb(163, 162, 162);
+}
+
+/*
+   DROPDOWN TOGGLE (MOBILE)*/
+.dropdown-toggle-mobile {
+  padding: 15px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dropdown-toggle-mobile:hover {
+  background-color: rgb(231, 229, 229);
+  color: #072040;
+}
+
+/* DROPDOWN MENU (MOBILE)*/
+.dropdown-menu-mobile {
+  max-height: 0;
+  overflow: hidden;
+  background: #0f2f57;
+  transition: max-height 0.3s ease;
+}
+
+.dropdown-menu-mobile.open {
+  max-height: 1000px;
+}
+
+/* left image */
+.dropdown-left-mobile img {
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+/* columns */
+.dropdown-columns-mobile {
+  padding: 15px;
+}
+
+.dropdown-column-mobile {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.dropdown-column-mobile li {
+  margin: 8px 0;
+}
+
+.dropdown-column-mobile li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-column-mobile li a:hover {
+  color: #c09632;
+}
+
+/* BOTTOM SECTION (TITLE + CARD)*/
+.menu-bottom-section {
+  margin: 15px 20px;
+  border-top: 1px solid #1a3355;
+}
+
+/* bottom section title */
+.menu-bottom-section h3 {
+  color: #fff;
+  margin: 15px auto;
+  font-size: 16px;
+}
+
+/* bottom card */
+.menu-card {
+  margin: 10px auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  color: #072040;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card-btn:hover {
+  background: #072040;
+  color: white;
+}

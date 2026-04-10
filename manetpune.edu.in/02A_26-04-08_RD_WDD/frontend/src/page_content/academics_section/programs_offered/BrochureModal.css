@@ -1,0 +1,214 @@
+.brochure-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: clamp(10px, 2vw, 20px);
+}
+
+/* Modal */
+.brochure-modal {
+  background: #fff;
+  border-radius: clamp(8px, 1vw, 12px);
+  padding: clamp(20px, 2vw, 35px);
+  width: clamp(280px, 35vw, 420px);
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 clamp(8px, 1vw, 12px) clamp(20px, 4vw, 40px) rgba(0, 0, 0, 0.2);
+}
+
+/* Close Button */
+.brochure-close {
+  position: absolute;
+  top: clamp(8px, 1vw, 14px);
+  right: clamp(8px, 1vw, 14px);
+  background: none;
+  border: none;
+  font-size: clamp(14px, 2vw, 18px);
+  cursor: pointer;
+  color: #666;
+}
+
+.brochure-close:hover {
+  color: #000;
+}
+
+/* Title */
+.brochure-title {
+  text-align: center;
+  font-size: clamp(18px, 2vw, 24px);
+  color: #072040;
+  margin-bottom: clamp(6px, 1vw, 10px);
+}
+
+/* Subtitle */
+.brochure-subtitle {
+  text-align: center;
+  font-size: clamp(12px, 1.5vw, 14px);
+  color: #666;
+  margin-bottom: clamp(16px, 2vw, 24px);
+}
+
+/* Message */
+.brochure-msg {
+  text-align: center;
+  padding: clamp(8px, 1vw, 12px);
+  border-radius: clamp(5px, 1vw, 8px);
+  font-size: clamp(12px, 1.5vw, 14px);
+  margin-bottom: clamp(12px, 1.5vw, 16px);
+}
+
+.brochure-msg.success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.brochure-msg.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Form */
+.brochure-form {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.5vw, 18px);
+}
+
+/* Fields */
+.brochure-field {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 0.5vw, 8px);
+}
+
+.brochure-field label {
+  font-size: clamp(12px, 1.3vw, 14px);
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Inputs */
+.brochure-field input,
+.brochure-field select,
+.brochure-field textarea {
+  padding: clamp(8px, 1vw, 12px);
+  border: 1.5px solid #d1d5db;
+  border-radius: clamp(6px, 0.8vw, 8px);
+  font-size: clamp(13px, 1.5vw, 15px);
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.brochure-field textarea {
+  resize: vertical;
+}
+
+.brochure-field input:focus,
+.brochure-field select:focus,
+.brochure-field textarea:focus {
+  border-color: #072040;
+}
+
+/* Captcha Row */
+.brochure-captcha-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1vw, 12px);
+  flex-wrap: wrap;
+}
+
+.brochure-captcha-q {
+  font-weight: 700;
+  font-size: clamp(14px, 1.8vw, 18px);
+  color: #072040;
+}
+
+.brochure-captcha-row input {
+  width: clamp(60px, 10vw, 90px);
+}
+
+/* Refresh Button */
+.brochure-refresh {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: clamp(5px, 0.8vw, 8px);
+  padding: clamp(6px, 1vw, 10px);
+  cursor: pointer;
+  font-size: clamp(14px, 1.5vw, 18px);
+  color: #374151;
+}
+
+.brochure-refresh:hover {
+  background: #e5e7eb;
+}
+
+/* Robot Checkbox */
+.brochure-robot-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1vw, 12px);
+  padding: clamp(10px, 1.2vw, 14px);
+  border: 1.5px solid #d1d5db;
+  border-radius: clamp(6px, 0.8vw, 8px);
+  background: #f9fafb;
+}
+
+.brochure-robot-row input[type="checkbox"] {
+  width: clamp(16px, 1.5vw, 20px);
+  height: clamp(16px, 1.5vw, 20px);
+  cursor: pointer;
+}
+
+.brochure-robot-row label {
+  font-size: clamp(13px, 1.5vw, 15px);
+  cursor: pointer;
+}
+
+
+/* Recaptcha */
+.brochure-recaptcha {
+  width: clamp(160px, 20vw, 300px) !important;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+/* Success Modal */
+.brochure-success-modal {
+  text-align: center;
+  padding: clamp(30px, 4vw, 50px);
+}
+
+.brochure-success-icon {
+  font-size: clamp(36px, 5vw, 52px);
+  margin-bottom: clamp(10px, 1vw, 14px);
+}
+
+/* Buttons */
+.brochure-view-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  margin-bottom: clamp(10px, 1vw, 14px);
+}
+
+.brochure-close-btn {
+  background: none;
+  border: 1.5px solid #d1d5db;
+  padding: clamp(8px, 1vw, 12px);
+  border-radius: clamp(6px, 1vw, 10px);
+  font-size: clamp(13px, 1.5vw, 15px);
+  cursor: pointer;
+  color: #374151;
+  width: 100%;
+}
+
+.brochure-close-btn:hover {
+  background: #f3f4f6;
+}

@@ -1,0 +1,131 @@
+/* Responsive Header (Using clamp(), No Media Queries) */
+.header {
+  background: #072040;
+  border-bottom: 1px solid #ddd;
+  color: white;
+  padding: 0 clamp(16px, 2vw, 24px) clamp(8px, 1vw, 12px) clamp(16px, 2vw, 24px);
+}
+
+.head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.head-right {
+  display: flex;
+  gap: clamp(6px, 1vw, 12px);
+  margin-left: auto;
+  padding: 6px;
+}
+
+/* Button base */
+.head-btn {
+  margin: 5px 0;
+  padding: clamp(4px, 0.5vw, 10px) clamp(6px, 1vw, 15px);
+  background: #cfb888;
+  border: 1px solid white;
+  color: #000;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: clamp(9px, 1.2vw, 16px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.head-btn:hover {
+  color: black;
+}
+
+/* Admission button */
+.head-btn.admission {
+  background: #cfb888;
+  border: 1px solid white;
+  color: #000;
+  font-weight: 600;
+}
+
+.glow-text {
+  animation: textBlink 1s ease-in-out infinite;
+}
+
+@keyframes textBlink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.head-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 40px);
+  padding: clamp(6px, 1vw, 15px);
+  text-align: left;
+}
+
+.head-logo {
+  height: auto;
+}
+
+#manet-logo {
+  max-width: clamp(60px, 12vw, 100px);
+  border-radius: 50%;
+}
+
+#head-mit-logo {
+  display: block;
+  max-width: clamp(100px, 15vw, 200px);
+}
+
+#institute-name {
+  font-family: "DM Serif Text", Helvetica, serif !important;
+  font-size: clamp(20px, 2.5vw, 45px);
+  font-weight: 400;
+  line-height: clamp(20px, 2.5vw, 35px);
+  margin: clamp(2px, 0.5vw, 6px) 0;
+  color: whitesmoke;
+  word-spacing: clamp(1px, 0.2vw, 3px);
+}
+
+#institute-details {
+  font-size: clamp(10px, 1.5vw, 18px);
+  color: wheat;
+  margin: clamp(6px, 0.8vw, 10px) 0 clamp(2px, 0.8vw, 6px) 0;
+  line-height: clamp(10px, 2vw, 24px);
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0;
+  }
+  .head-center {
+    width: auto;
+    background-color: whitesmoke;
+    padding: clamp(6px, 1vw, 12px);
+    margin: 0;
+  }
+  #head-mit-logo {
+    display: none;
+  }
+  #institute-name {
+    color: #072040;
+    text-align: left;
+  }
+  #institute-details {
+    color: rgb(82, 78, 78);
+  }
+}
