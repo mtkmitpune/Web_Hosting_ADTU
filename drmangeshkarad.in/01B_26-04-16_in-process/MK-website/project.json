@@ -1,0 +1,24 @@
+{
+  "overview": "Professional website header for Dr. Mangesh Karad featuring a sticky navigation bar with 7 menu items and a full-width hero banner section with leadership-themed content, using an orange/green/purple color palette.",
+  "features": [
+    "Sticky navigation bar with 7 menu items",
+    "Mobile hamburger menu with smooth toggle",
+    "Active state and hover effects on nav links",
+    "Full-width hero banner with gradient background",
+    "Leadership heading and subheading with CTA button",
+    "Image placeholder in hero section",
+    "Responsive design for desktop, tablet, and mobile",
+    "Poppins font with strong typographic hierarchy",
+    "Orange, green, and purple brand color palette"
+  ],
+  "category": "personal-professional",
+  "tags": [
+    "navigation",
+    "hero-banner",
+    "responsive",
+    "professional",
+    "political",
+    "leadership"
+  ],
+  "last_updated": "2026-04-11T14:34:03.915Z"
+}

@@ -1,0 +1,1106 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,600;1,6..12,300&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Nunito Sans", sans-serif;
+    --font-body: "Poppins", sans-serif;
+    --font-mono: monospace;
+    --radius: 0.5rem;
+
+    --background: 0.98 0 0;
+    --foreground: 0.18 0 0;
+    --card: 0.99 0.01 0;
+    --card-foreground: 0.18 0 0;
+    --popover: 0.99 0.01 0;
+    --popover-foreground: 0.18 0 0;
+
+    --primary: 0.38 0.13 270;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.55 0.14 145;
+    --secondary-foreground: 0.98 0 0;
+    --muted: 0.92 0.02 0;
+    --muted-foreground: 0.45 0 0;
+
+    --accent: 0.65 0.2 45;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0.02 0;
+    --input: 0.92 0.02 0;
+    --ring: 0.38 0.13 270;
+
+    --chart-1: 0.65 0.2 45;
+    --chart-2: 0.55 0.14 145;
+    --chart-3: 0.38 0.13 270;
+    --chart-4: 0.62 0.15 15;
+    --chart-5: 0.52 0.1 200;
+
+    --sidebar: 0.98 0 0;
+    --sidebar-foreground: 0.18 0 0;
+    --sidebar-primary: 0.38 0.13 270;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.65 0.2 45;
+    --sidebar-accent-foreground: 0.18 0 0;
+    --sidebar-border: 0.88 0.02 0;
+    --sidebar-ring: 0.38 0.13 270;
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      oklch(0.38 0.13 270) 0%,
+      oklch(0.55 0.14 145) 100%
+    );
+    --gradient-accent: linear-gradient(
+      135deg,
+      oklch(0.65 0.2 45) 0%,
+      oklch(0.38 0.13 270) 100%
+    );
+  }
+
+  .dark {
+    --background: 0.14 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.19 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.23 0.01 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.72 0.12 270;
+    --primary-foreground: 0.14 0 0;
+
+    --secondary: 0.62 0.13 145;
+    --secondary-foreground: 0.14 0 0;
+    --muted: 0.23 0.01 0;
+    --muted-foreground: 0.6 0 0;
+
+    --accent: 0.72 0.18 45;
+    --accent-foreground: 0.14 0 0;
+
+    --destructive: 0.65 0.19 22;
+    --destructive-foreground: 0.14 0 0;
+
+    --border: 0.27 0.02 0;
+    --input: 0.23 0.01 0;
+    --ring: 0.72 0.12 270;
+
+    --chart-1: 0.72 0.18 45;
+    --chart-2: 0.62 0.13 145;
+    --chart-3: 0.72 0.12 270;
+    --chart-4: 0.65 0.14 15;
+    --chart-5: 0.58 0.09 200;
+
+    --sidebar: 0.19 0 0;
+    --sidebar-foreground: 0.95 0 0;
+    --sidebar-primary: 0.72 0.12 270;
+    --sidebar-primary-foreground: 0.14 0 0;
+    --sidebar-accent: 0.72 0.18 45;
+    --sidebar-accent-foreground: 0.14 0 0;
+    --sidebar-border: 0.27 0.02 0;
+    --sidebar-ring: 0.72 0.12 270;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/assets/fonts/Poppins.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/fonts/Inter.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-subtle {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  }
+
+  .text-display {
+    @apply font-display tracking-wide;
+    font-weight: 300;
+    line-height: 1.15;
+  }
+
+  .text-body {
+    @apply font-body font-normal leading-relaxed;
+  }
+
+  /* Multi-line colored heading system */
+  .heading-display {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+  }
+
+  .heading-line-dark {
+    color: #1a1a2e;
+  }
+
+  .heading-line-orange {
+    color: #ed8040;
+  }
+
+  .heading-line-green {
+    color: #70b285;
+  }
+
+  /* ── Fluid container — scales from 1152px up to 2800px ── */
+  .container-fluid {
+    width: 100%;
+    max-width: clamp(1152px, 85vw, 2800px);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(16px, 3vw, 80px);
+    padding-right: clamp(16px, 3vw, 80px);
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     FLUID TYPOGRAPHY — scales from ~375px up to 3200px
+  ───────────────────────────────────────────────────────── */
+
+  /* Hero */
+  .fluid-hero-heading {
+    font-size: clamp(2rem, 3.2vw, 9rem);
+  }
+  .fluid-hero-subheading {
+    font-size: clamp(0.9rem, 1.3vw, 3.2rem);
+  }
+  .fluid-hero-stat-value {
+    font-size: clamp(1.5rem, 2.2vw, 6rem);
+  }
+  .fluid-hero-stat-label {
+    font-size: clamp(0.7rem, 0.95vw, 2.2rem);
+  }
+  .fluid-hero-badge-text {
+    font-size: clamp(0.65rem, 0.85vw, 1.8rem);
+  }
+  .fluid-hero-role-tag {
+    font-size: clamp(0.7rem, 0.88vw, 1.8rem);
+  }
+
+  /* Navigation */
+  .fluid-nav-link {
+    font-size: calc(clamp(0.6875rem, 0.72vw, 0.8125rem) + 2px);
+  }
+  .fluid-nav-brand {
+    font-size: clamp(0.9rem, 1.1vw, 2.25rem);
+  }
+  .fluid-nav-sub {
+    font-size: clamp(0.55rem, 0.72vw, 1.35rem);
+  }
+
+  /* Section headings (all sections) */
+  .fluid-section-heading {
+    font-size: clamp(2rem, 2.5vw, 8rem);
+  }
+  .fluid-section-intro {
+    font-size: clamp(1rem, 1.3vw, 2.8rem);
+  }
+  .fluid-section-label {
+    font-size: clamp(0.75rem, 0.85vw, 1.8rem);
+  }
+  .fluid-subsection-heading {
+    font-size: clamp(1.3rem, 1.8vw, 5rem);
+  }
+
+  /* Biography cards */
+  .fluid-card-title {
+    font-size: clamp(1rem, 1.3vw, 3rem);
+    font-weight: 700;
+  }
+  .fluid-card-desc {
+    font-size: clamp(0.75rem, 1vw, 2rem);
+  }
+  .fluid-ghost-number {
+    font-size: clamp(5rem, 10vw, 18rem);
+  }
+  .fluid-stats-bar-value {
+    font-size: clamp(2rem, 3vw, 7rem);
+  }
+  .fluid-stats-bar-label {
+    font-size: clamp(0.75rem, 0.95vw, 2rem);
+  }
+
+  /* Timeline cards */
+  .fluid-timeline-title {
+    font-size: clamp(1rem, 1.4vw, 3rem);
+    font-weight: 700;
+  }
+  .fluid-timeline-desc {
+    font-size: clamp(0.8rem, 1.1vw, 2.4rem);
+  }
+  .fluid-timeline-year {
+    font-size: clamp(0.7rem, 0.9vw, 1.8rem);
+  }
+  .fluid-era-label {
+    font-size: clamp(0.75rem, 0.95vw, 2rem);
+  }
+  .fluid-era-range {
+    font-size: clamp(0.65rem, 0.85vw, 1.6rem);
+  }
+
+  /* Key Achievements */
+  .fluid-achievement-category {
+    font-size: clamp(0.75rem, 0.85vw, 1.8rem);
+  }
+  .fluid-achievement-stat {
+    font-size: 1.2rem;
+    line-height: 1.2;
+  }
+  .fluid-achievement-title {
+    font-size: clamp(1rem, 1.3vw, 3rem);
+    font-weight: 700;
+  }
+  .fluid-achievement-desc {
+    font-size: clamp(0.85rem, 1.1vw, 2.4rem);
+  }
+  .fluid-achievement-counter {
+    font-size: clamp(1.8rem, 3vw, 7.5rem);
+  }
+  .fluid-achievement-counter-label {
+    font-size: clamp(0.75rem, 0.85vw, 1.8rem);
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     FLUID SPACING
+  ───────────────────────────────────────────────────────── */
+
+  /* Section vertical padding */
+  .fluid-section-py {
+    padding-top: clamp(4rem, 8vw, 12rem);
+    padding-bottom: clamp(4rem, 8vw, 12rem);
+  }
+  .fluid-section-py-sm {
+    padding-top: clamp(2.5rem, 5vw, 8rem);
+    padding-bottom: clamp(2.5rem, 5vw, 8rem);
+  }
+
+  /* Card padding */
+  .fluid-card-p {
+    padding: clamp(1.25rem, 1.8vw, 2.5rem);
+  }
+  .fluid-card-p-lg {
+    padding: clamp(1.5rem, 2vw, 3rem);
+  }
+
+  /* Grid gaps */
+  .fluid-grid-gap {
+    gap: clamp(1rem, 2vw, 2.5rem);
+  }
+  .fluid-spine-gap {
+    gap: clamp(2rem, 4vw, 6rem);
+  }
+
+  /* Hero padding-top (clears navbar) */
+  .fluid-hero-pt {
+    padding-top: clamp(5rem, 8vw, 14rem);
+  }
+  .fluid-hero-stats-py {
+    padding-top: clamp(1.25rem, 1.8vw, 2.5rem);
+    padding-bottom: clamp(1.25rem, 1.8vw, 2.5rem);
+  }
+
+  /* Navbar height */
+  .fluid-navbar-h {
+    height: clamp(64px, 5vw, 96px);
+  }
+
+  /* Chapter card image height */
+  .fluid-chapter-img {
+    height: clamp(160px, 18vw, 360px);
+  }
+
+  /* Timeline card image aspect — use clamp on the container min-height */
+  .fluid-timeline-img {
+    min-height: clamp(140px, 14vw, 260px);
+  }
+
+  /* Biography intro heading */
+  .fluid-bio-intro-heading {
+    font-size: clamp(1.3rem, 1.8vw, 5rem);
+  }
+  .fluid-bio-text-sm {
+    font-size: clamp(0.8rem, 1.1vw, 2.4rem);
+  }
+
+  /* Perseverance section */
+  .fluid-perseverance-heading {
+    font-size: clamp(1.3rem, 1.8vw, 5rem);
+  }
+  .fluid-perseverance-quote {
+    font-size: clamp(0.9rem, 1.3vw, 2.8rem);
+  }
+  .fluid-perseverance-body {
+    font-size: clamp(0.8rem, 1.1vw, 2.4rem);
+  }
+}
+
+/* ─── Hero section — two-mode layout ──────────────────────── */
+
+/*
+  MODE A (>1120px): side-by-side background-image layout.
+  MODE B (≤1120px): stacked vertical — text top, image below, stats strip.
+*/
+
+/* Section wrapper */
+.hero-section {
+  display: block;
+  overflow: hidden;
+}
+
+/* ── MODE A — visible only above 1120px ── */
+.hero-desktop-layout {
+  display: none; /* hidden by default; shown on large screens */
+  position: relative;
+  min-height: 100vh;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ── MODE B — visible only at ≤1120px ── */
+.hero-mobile-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Text block — solid dark background so no image bleeds through */
+.hero-mobile-text-block {
+  background: linear-gradient(160deg, #0f0f1a 0%, #1a1a2e 60%, #16213e 100%);
+  padding-top: 90px; /* clear fixed navbar */
+  padding-bottom: 36px;
+}
+
+.hero-mobile-text-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Portrait image block */
+.hero-mobile-image-block {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0; /* remove gap below inline img */
+}
+
+.hero-mobile-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: bottom right; /* show face from bottom right */
+  display: block;
+}
+
+/* ── Larger mobile / tablet — taller image ── */
+@media (min-width: 480px) {
+  .hero-mobile-image {
+    height: 450px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-mobile-image {
+    height: 520px;
+    object-position: bottom right; /* fine-tune so face is centred */
+  }
+}
+
+/* ── Switch modes at 1121px ── */
+@media (min-width: 1121px) {
+  .hero-desktop-layout {
+    display: flex; /* enable the desktop layout */
+  }
+
+  .hero-mobile-layout {
+    display: none; /* hide the stacked layout */
+  }
+}
+
+/* ── Background image positioning inside desktop layout ── */
+.hero-bg-position {
+  object-position: bottom right;
+}
+
+/* ─── Hero / entrance animations ─────────────────────────── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease both;
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+.animate-slide-up {
+  animation: slideUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* Animation delays */
+.delay-100 {
+  animation-delay: 0.10s;
+}
+.delay-200 {
+  animation-delay: 0.20s;
+}
+.delay-300 {
+  animation-delay: 0.30s;
+}
+.delay-400 {
+  animation-delay: 0.40s;
+}
+.delay-500 {
+  animation-delay: 0.50s;
+}
+.delay-600 {
+  animation-delay: 0.60s;
+}
+
+/* ─── Timeline animations ─────────────────────────────────── */
+
+/* Glowing animated spine */
+@keyframes spineGlow {
+  0%,
+  100% {
+    opacity: 0.6;
+    filter: blur(0px);
+  }
+  50% {
+    opacity: 1;
+    filter: blur(1px);
+  }
+}
+
+@keyframes spinePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 8px rgba(112, 178, 133, 0.4), 0 0 20px
+      rgba(237, 128, 64, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(237, 128, 64, 0.6), 0 0 40px
+      rgba(82, 45, 126, 0.3);
+  }
+}
+
+/* Dot outer ring pulse */
+@keyframes dotPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* Dot activation pop */
+@keyframes dotPop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Card slide from left */
+@keyframes cardSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Card slide from right */
+@keyframes cardSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Underline glow for section title */
+@keyframes underlineGlow {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scaleX(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1.02);
+  }
+}
+
+/* Horizontal bounce for scroll hint arrow */
+@keyframes bounceX {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+/* Year gradient reveal */
+@keyframes yearReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ── Spine ─────────────────────────────────────────────────── */
+.timeline-spine {
+  background: linear-gradient(
+    to bottom,
+    #70b285 0%,
+    #70b285 28%,
+    #ed8040 28%,
+    #ed8040 65%,
+    #522d7e 65%,
+    #a66ee8 100%
+  );
+  animation: spineGlow 3s ease-in-out infinite;
+}
+
+/* ── Spine dots ─────────────────────────────────────────────── */
+.spine-dot-container {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spine-dot-pulse {
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  animation: dotPulse 2.4s ease-out infinite;
+  opacity: 0;
+}
+
+.spine-dot-inner {
+  transform: scale(0.5);
+  opacity: 0;
+}
+
+.dot-activated .spine-dot-inner {
+  animation: dotPop 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.dot-activated .spine-dot-pulse {
+  opacity: 0.5;
+}
+
+/* ── Card glassmorphism (legacy / unused) ───────────────────── */
+.timeline-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow
+    0.3s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Card light style (new) ─────────────────────────────────── */
+.timeline-card-light {
+  background: #ffffff;
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow
+    0.3s ease;
+}
+
+.timeline-card-light:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* ── Card entrance (JS-controlled) ─────────────────────────── */
+.timeline-card-enter-left {
+  opacity: 0;
+  transform: translateX(-80px);
+  transition: opacity 700ms cubic-bezier(0.25, 0.46, 0.45, 0.94), transform
+    700ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.timeline-card-enter-right {
+  opacity: 0;
+  transform: translateX(80px);
+  transition: opacity 700ms cubic-bezier(0.25, 0.46, 0.45, 0.94), transform
+    700ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.timeline-card-enter-left.card-visible,
+.timeline-card-enter-right.card-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── Year gradient text ─────────────────────────────────────── */
+.timeline-year-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--year-color) 0%,
+    color-mix(in oklch, var(--year-color) 70%, white) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Era divider ────────────────────────────────────────────── */
+.era-divider {
+  position: relative;
+}
+
+/* ── Underline glow animation class ────────────────────────── */
+.animate-underline-glow {
+  animation: underlineGlow 2.5s ease-in-out infinite;
+  transform-origin: left center;
+}
+
+/* ── Bounce-X for scroll hint ───────────────────────────────── */
+.animate-bounce-x {
+  animation: bounceX 1.2s ease-in-out infinite;
+  display: inline-block;
+}
+
+/* ──────────────────────────────────────────────────────────── */
+/* ── VERTICAL TIMELINE ────────────────────────────────────── */
+/* ──────────────────────────────────────────────────────────── */
+
+/* Outer wrapper — positions the vertical spine */
+.timeline-v-container {
+  position: relative;
+}
+
+/* The central vertical spine line */
+.timeline-v-spine-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  transform: translateX(-50%);
+  background: #e5e7eb;
+  z-index: 0;
+}
+
+/* Each row holds left slot + spine col + right slot */
+.timeline-v-row {
+  display: grid;
+  grid-template-columns: 1fr 80px 1fr;
+  align-items: start;
+  margin-bottom: 56px;
+  position: relative;
+}
+
+/* Left and right card slots */
+.timeline-v-slot {
+  display: flex;
+  align-items: stretch;
+}
+
+.timeline-v-slot-left {
+  justify-content: flex-end;
+  padding-right: 48px;
+}
+
+.timeline-v-slot-right {
+  justify-content: flex-start;
+  padding-left: 48px;
+}
+
+/* Spine center column */
+.timeline-v-spine-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+  padding-top: 28px; /* space for year badge above dot */
+}
+
+/* ── Card wrapper with enter animation ── */
+.timeline-v-card {
+  width: 100%;
+  max-width: clamp(420px, 35vw, 700px);
+  position: relative;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-v-card-left {
+  opacity: 0;
+  transform: translateX(-40px);
+}
+
+.timeline-v-card-right {
+  opacity: 0;
+  transform: translateX(40px);
+}
+
+.timeline-v-card-left.timeline-v-card-visible,
+.timeline-v-card-right.timeline-v-card-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Connector line from card to spine */
+.timeline-v-connector {
+  position: absolute;
+  top: 50%;
+  width: 48px;
+  height: 2px;
+  transform: translateY(-50%);
+  opacity: 0.35;
+}
+
+.timeline-v-card-left .timeline-v-connector {
+  right: -48px;
+}
+
+.timeline-v-card-right .timeline-v-connector {
+  left: -48px;
+}
+
+/* ── Card visual ── */
+.timeline-card-v {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: clamp(280px, 30vw, 480px);
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow
+    0.3s ease;
+}
+
+.timeline-card-v:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ── Mobile: single column, spine on left ── */
+@media (max-width: 767px) {
+  .timeline-v-spine-line {
+    left: 20px;
+    transform: none;
+  }
+
+  .timeline-v-row {
+    grid-template-columns: 40px 1fr;
+    grid-template-rows: auto;
+    margin-bottom: 40px;
+  }
+
+  .timeline-v-slot-left {
+    display: none;
+  }
+
+  .timeline-v-slot-right {
+    grid-column: 2;
+    grid-row: 1;
+    padding-left: 20px;
+    padding-right: 0;
+    justify-content: flex-start;
+  }
+
+  .timeline-v-spine-col {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 36px;
+  }
+
+  /* For left-slot cards (even index), move to right column on mobile */
+  .timeline-v-slot-left:has(.timeline-v-card) {
+    display: flex;
+    grid-column: 2;
+    grid-row: 1;
+    padding-left: 20px;
+    padding-right: 0;
+    justify-content: flex-start;
+  }
+
+  .timeline-v-card-left {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  .timeline-v-card-right {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  .timeline-v-card-left.timeline-v-card-visible,
+  .timeline-v-card-right.timeline-v-card-visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ─── Key Achievements ────────────────────────────────────── */
+
+/* Ensure heading colors are always explicit and visible */
+.heading-line-dark {
+  color: #1a1a2e !important;
+}
+
+.heading-line-orange {
+  color: #ed8040 !important;
+}
+
+.heading-line-green {
+  color: #70b285 !important;
+}
+
+/* Desktop/tablet: keep each heading line and subheading on one line */
+#achievements .heading-display .heading-line-dark,
+#achievements .heading-display .heading-line-orange,
+#achievements .heading-display .heading-line-green {
+  white-space: nowrap;
+}
+
+/* Inline heading: "Key Achievements" on one line */
+.achievements-heading-inline {
+  white-space: nowrap;
+}
+.achievements-heading-inline .heading-line-dark,
+.achievements-heading-inline .heading-line-orange {
+  display: inline;
+}
+
+#achievements .fluid-section-intro {
+  white-space: nowrap;
+}
+
+/* Mobile: allow wrapping so text isn't cut off */
+@media (max-width: 767px) {
+  #achievements .heading-display .heading-line-dark,
+  #achievements .heading-display .heading-line-orange,
+  #achievements .heading-display .heading-line-green {
+    white-space: normal;
+  }
+
+  .achievements-heading-inline {
+    white-space: normal;
+  }
+  .achievements-heading-inline .heading-line-dark,
+  .achievements-heading-inline .heading-line-orange {
+    display: block;
+  }
+
+  #achievements .fluid-section-intro {
+    white-space: normal;
+  }
+}
+
+/* Mobile: ensure section label badge doesn't overflow */
+@media (max-width: 768px) {
+  /* Force Key Achievements header to always be visible on mobile,
+     regardless of IntersectionObserver / JS animation state */
+  .achievements-header-wrapper {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .fluid-section-label {
+    font-size: clamp(0.75rem, 3.5vw, 1rem);
+    letter-spacing: 0.1em;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  /* Key Achievements section heading — always readable on mobile */
+  #achievements .fluid-section-heading {
+    font-size: clamp(2rem, 7vw, 3rem);
+    font-weight: 700 !important;
+    line-height: 1.2;
+  }
+
+  /* Force heading-display weight to bold on mobile for readability */
+  #achievements h2.heading-display {
+    font-weight: 700 !important;
+  }
+
+  /* Ensure the heading title block is always visible regardless of JS animation */
+  #achievements .heading-line-dark,
+  #achievements .heading-line-orange,
+  #achievements .heading-line-green {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  /* Achievement category labels — readable on mobile */
+  .fluid-achievement-category {
+    font-size: clamp(0.75rem, 3vw, 1rem);
+  }
+
+  /* Intro text below heading */
+  .fluid-section-intro {
+    font-size: clamp(1rem, 4vw, 1.15rem);
+  }
+}
+
+/* Stagger delays for 12 achievement cards */
+.delay-700 {
+  animation-delay: 0.70s;
+}
+.delay-800 {
+  animation-delay: 0.80s;
+}
+.delay-900 {
+  animation-delay: 0.90s;
+}
+.delay-1000 {
+  animation-delay: 1.00s;
+}
+.delay-1100 {
+  animation-delay: 1.10s;
+}
+.delay-1200 {
+  animation-delay: 1.20s;
+}
+
+/* Card lift + glow hover (JS-inline handles most, but CSS class fallback) */
+.achievement-card {
+  will-change: transform, box-shadow;
+}
+
+/* ─── Reduced motion ──────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-fade-in-up,
+  .animate-slide-up,
+  .animate-underline-glow {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .timeline-card-enter-left,
+  .timeline-card-enter-right {
+    opacity: 1;
+    transform: translateX(0);
+    transition: none;
+  }
+
+  .timeline-v-card-left,
+  .timeline-v-card-right {
+    opacity: 1;
+    transform: translateX(0);
+    transition: none;
+  }
+
+  .spine-dot-pulse {
+    animation: none;
+  }
+
+  .timeline-spine {
+    animation: none;
+  }
+
+  .dot-activated .spine-dot-inner {
+    animation: none;
+    transform: scale(1);
+    opacity: 1;
+  }
+}
