@@ -1,0 +1,12 @@
+.proud-alumni-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(clamp(250px, 30vw, 500px), 1fr));
+  gap: clamp(15px, 2vw, 30px);
+}
+
+.proud-alumni-img {
+  width: clamp(100px, 10vw, 180px);
+  height: clamp(100px, 10vw, 180px);
+  border-radius: 10px;
+  object-fit: cover;
+}

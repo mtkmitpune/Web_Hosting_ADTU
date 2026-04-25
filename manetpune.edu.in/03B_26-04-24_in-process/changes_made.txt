@@ -1,0 +1,10 @@
+In manet_db.sql file
+changed link_url values in latest_news table
+from - http://localhost:5000/admissions/admission-2026
+to - https://manet.mitadtu.in/admissions/admission-2026
+
+AND finally
+
+changed link_url values in latest_news table
+from - https://manet.mitadtu.in/admissions/admission-2026
+to - https://manetpune.edu.in/admissions/admission-2026

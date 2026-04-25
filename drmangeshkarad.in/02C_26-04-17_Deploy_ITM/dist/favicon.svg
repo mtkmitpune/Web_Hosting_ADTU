@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Dr. Mangesh Karad">
+  <defs>
+    <linearGradient id="mk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#522d7e"/>
+      <stop offset="55%" stop-color="#6b3ba8"/>
+      <stop offset="100%" stop-color="#ed8040"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#mk)"/>
+  <path
+    fill="#ffffff"
+    d="M 8 24 L 8 8 L 12 8 L 16 17 L 20 8 L 24 8 L 24 24 L 21 24 L 21 12 L 16 20 L 11 12 L 11 24 Z"
+  />
+</svg>

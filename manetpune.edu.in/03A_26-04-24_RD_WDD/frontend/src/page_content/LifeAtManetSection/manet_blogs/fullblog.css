@@ -1,0 +1,125 @@
+.fullblog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: clamp(15px, 3vw, 30px);
+}
+
+.blog-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.blog-subtitle {
+  margin: 0;
+  margin-left: 0;
+  font-size: clamp(10px, 1.3vw, 20px);
+  color: goldenrod;
+  font-weight: 500;
+}
+
+.fullblog-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(10px, 2vw, 20px);
+}
+
+.fullblog-card {
+  width: clamp(300px, 40%, 500px);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.fullblog-card-header {
+  padding: clamp(8px, 1.5vw, 15px);
+  border-bottom: 1px solid #eee;
+  font-size: clamp(14px, 1.2vw, 18px);
+}
+
+.fullblog-card-body {
+  display: flex;
+  padding: clamp(8px, 1.5vw, 15px);
+  gap: clamp(8px, 1.5vw, 12px);
+}
+
+.fullblog-header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#blog-title {
+  font-size: clamp(14px, 2vw, 25px);
+}
+
+
+.fullblog-meta {
+  font-weight: 500;
+  margin: 8px 0 0 0;
+  font-size: 18px;
+  color: rgb(97, 95, 95);
+}
+
+.truncated {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  /* show 4 lines max */
+  -webkit-box-orient: vertical;
+  margin-bottom: clamp(6px, 1vw, 10px);
+}
+
+.blog-link {
+  margin-left: auto;
+  color: #0b214a;
+  padding: clamp(3px, 0.5vw, 6px) clamp(6px, 1vw, 10px);
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: clamp(9px, 1vw, 14px);
+  background: none;
+  font-weight: 600;
+}
+
+.blog-link:hover {
+  color: orange;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .fullblog-card-body {
+    flex-direction: column;
+  }
+
+  .blog-subtitle {
+    margin: 5px;
+  }
+
+
+  .blog-side-text {
+    width: 100%;
+  }
+
+  .blog-top {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .fullblog-header {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 0;
+  }
+
+  .blog-link {
+    margin-left: 0;
+    align-self: flex-start;
+  }
+}

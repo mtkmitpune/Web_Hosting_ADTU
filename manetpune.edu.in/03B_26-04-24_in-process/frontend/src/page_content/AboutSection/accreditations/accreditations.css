@@ -1,0 +1,57 @@
+/* Outer Container */
+.acc-content-container {
+  width: clamp(85%, 70vw, 80%);
+  margin: 0 auto;
+}
+
+/* Subtitle */
+.acc-section-subtitle {
+  text-align: center;
+  color: darkgoldenrod;
+  font-size: clamp(12px, 1.2vw, 16px);
+  font-weight: 500;
+}
+
+/* Cards Wrapper */
+.acc-cards-section {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(15px, 2vw, 30px);
+}
+
+/* Single Card */
+.acc-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: clamp(5px, 1vw, 10px);
+  cursor: pointer;
+  background: linear-gradient(135deg, #c8dbf3, #a7d0e4);
+  color: white;
+  border-radius: clamp(6px, 0.9vw, 10px);
+}
+
+/* Text Area */
+.acc-card-text {
+  flex: 1;
+  padding: 10px 15px;
+  min-width: clamp(200px, 40vw, 100%);
+}
+
+/* Title */
+.acc-card-text h3 {
+  color: #072040;
+  font-size: clamp(12px, 1.2vw, 16px);
+  font-weight: 500;
+  line-height: clamp(18px, 1.5vw, 24px);
+  text-transform: none;
+  margin: 0;
+}
+
+.page-content-btn {
+  margin: 0 auto;
+}
+
+.page-content-btn a:hover {
+color: white !important;
+}

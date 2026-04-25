@@ -1,0 +1,7 @@
+After testing the website we found 2 changes that need to be done, 
+sharing with you only those files. 
+replace the old file with a new one sharing in the zip file. 
+also path - 
+frontend-> src->components-> Footer.jsx , Navbar.jsx
+frontend-> src->pages-> Guidelines.jsx
+frontend-> src->Routes.jsx

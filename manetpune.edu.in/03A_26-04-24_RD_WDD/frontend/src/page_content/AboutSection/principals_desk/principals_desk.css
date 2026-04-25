@@ -1,0 +1,86 @@
+/* TOP SECTION WRAPPER */
+.prin-top-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(15px, 3vw, 40px);
+  flex-wrap: wrap;
+  padding: clamp(10px, 2vw, 30px);
+}
+
+/* IMAGE SECTION */
+.prin-photo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.prin-profile-img {
+  width: clamp(230px, 25vw, 420px);
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* TEXT SECTION */
+.prin-info {
+  flex: 2;
+  padding: clamp(5px, 1vw, 20px);
+}
+
+/* NAME */
+#prin-name {
+  color: #0b214a;
+  font-size: clamp(14px, 2vw, 28px);
+  font-weight: 600;
+  margin-bottom: clamp(5px, 0.5vw, 10px);
+}
+
+/* MESSAGE */
+.prin-message {
+  font-weight: 600;
+  font-style: italic;
+  color: cornflowerblue;
+  margin-top: clamp(5px, 2vw, 15px);
+}
+
+
+/* ================= SMALL SCREENS ================= */
+@media (max-width: 480px) {
+
+  .prin-top-section {
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 0;
+  }
+
+  /* Image first */
+  .prin-photo {
+    order: 1;
+    width: 100%;
+  }
+
+  /* Text below image */
+  .prin-info {
+    order: 2;
+    width: 100%;
+  }
+
+  #prin-name {
+ margin: 0;
+  }
+
+  .prin-message {
+  margin: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
